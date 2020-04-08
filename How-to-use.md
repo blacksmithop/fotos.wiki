@@ -3,8 +3,7 @@ Welcome to the fotos wiki!
 ### Using the API
 
 Requests can be made to: `https://blackrest.herokuapp.com/craw`
-[https://blackrest.herokuapp.com/craw/](Try it here)
-
+_[Try it here](https://blackrest.herokuapp.com/craw/)_
 Which will return a JSON of the form:
 
 `{
